@@ -19,8 +19,10 @@
 - **Solution**: Disable system LAN proxy/global proxy and refresh.
 
 ### Q7: How to train and infer without the WebUI?
-- **Training Script**: Run training in WebUI; command-line versions will be displayed in the message window.
-- **Inference Script**: Use provided scripts for inference, adjusting arguments as needed.
+- https://huggingface.co/lj1995/VoiceConversionWebUI/blob/main/myinfer-v2-0528.py
+```bash
+python myinfer-v2-0528.py 0 "C:\Desktop\input.wav" "C:\Desktop\added_IVF677_Flat_nprobe_1_v2.index" rmvpe "C:\Desktop\output.wav" "C:\Desktop\input.wav\model.pth" 0.66 cuda:0 True 3 0 1 0.33
+```
 
 ### Q8: Cuda error/Cuda out of memory.
 - **Solution**: Adjust batch size for training; for inference, modify settings in config.py. Consider upgrading the GPU if needed.
