@@ -1,5 +1,3 @@
-Certainly! Here's the revised FAQ:
-
 ## Q1: FFmpeg error/utf8 error.
 - **Issue**: FFmpeg may encounter errors with paths containing special characters like spaces or () causing FFmpeg errors. Chinese paths in the training set may lead to utf8 errors.
 - **Solution**: Ensure paths are free of special characters. For Chinese paths, consider renaming or moving the files to avoid utf8 errors.
@@ -78,3 +76,37 @@ python myinfer-v2-0528.py 0 "C:\Desktop\input.wav" "C:\Desktop\added_IVF677_Flat
 
 ## Q25: What is the function of Hop Length in training and inference?
 - **Answer:** Hop Length is used for tonal fluctuations. Lower values are more precise but slower, while higher values are quicker but less accurate.
+
+Certainly! Below, I've incorporated relevant information from the README into the FAQ:
+
+## Q26: What are the key improvements of Applio-RVC-Fork over the original RVC repository?
+- **Answer:** Applio-RVC-Fork introduces several enhancements over the original RVC repository, including an f0 inference algorithm overhaul, Paperspace integration, access to Tensorboard, CLI functionality, a hybrid f0 estimation method, UI changes for both inference and training, support for Text-to-Speech (TTS) using RVC models, and additional features like enhanced tone leakage reduction, efficient training, data efficiency, overtraining and mode collapse detection.
+
+### Q27: How has the f0 inference algorithm been improved in Applio?
+- **Answer:** Applio features a comprehensive overhaul of the f0 inference algorithm, introducing alternative methods like pyworld dio, crepe, and torchcrepe crepe-tiny model. Users can customize crepe_hop_length for the crepe algorithm through both the web GUI and CLI.
+
+### Q28: What is the significance of Paperspace integration in Applio?
+- **Answer:** Applio seamlessly integrates with Paperspace, offering features such as Paperspace arguments for sharing Gradio links, and a dedicated make file tailored for Paperspace users. Note that this feature is currently under maintenance.
+
+### Q29: How does Applio provide access to Tensorboard?
+- **Answer:** Applio facilitates easy access to Tensorboard through a Makefile and a Python script, allowing users to track training progress graphs, with a focus on 'g/total' under 'scalars' for monitoring model advancement.
+
+### Q30: What CLI functionality does Applio introduce?
+- **Answer:** Applio introduces command-line interface (CLI) functionality, enabling users to use the --is_cli flag in infer-web.py for CLI system usage. The CLI offers various commands for different tasks, providing a streamlined user experience.
+
+### Q31: What is the f0 hybrid estimation method introduced by Applio?
+- **Answer:** Applio offers a novel f0 hybrid estimation method by calculating nanmedian for a specified array of f0 methods, ensuring the best results from multiple methods. This hybrid estimation method is available exclusively in the CLI.
+
+### Q32: What changes have been made to the UI in Applio for both inference and training?
+- **Answer:** In the inference interface, there is a complete redesign for an enhanced user experience, including audio recording, drop-down menus for file selection, and an advanced settings section. In the training interface, improvements include a total epoch slider, increased save frequency limit, default recommended options, and better adaptation to high-resolution screens.
+
+### Q33: What additional features are introduced in Applio for users?
+- **Answer:** Applio introduces features such as compatibility with all VR/MDX models, Text-to-Speech (TTS) using RVC models with support for multiple languages and Edge-tts/Google-tts, resource management for uploading and downloading models, backups, datasets, and audios from various storage services, and additional processing capabilities like combining instrumental and vocals with volume control and effects.
+
+### Q34: What are some ongoing tasks (Todo) for Applio-RVC-Fork?
+- **Answer:** Ongoing tasks include investigating GPU detection issues, refining mode collapse prevention features, resolving CUDA compatibility issues, refactoring infer-web.py for modularity, expanding UVR model options, enhancing the installation process, implementing automatic updates, adding multilingual support, diversifying TTS methods, improving CLI functionality, keeping dependencies up-to-date, and developing a dataset creation assistant.
+
+### Q35: How can I contribute to Applio and ensure proper acknowledgment?
+- **Answer:** If you believe you've made contributions to the code utilized in Applio and should be acknowledged in the credits, please consider opening a pull request (PR). The repository aims to give proper recognition to all contributors, and your proactive approach is appreciated.
+
+**Note:** Please check the [Applio-RVC-Fork README](https://github.com/IAHispano/Applio-RVC-Fork/blob/main/README.md) for the most up-to-date information and additional details.
