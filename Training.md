@@ -1,6 +1,4 @@
-### Prerequisites
-Before you start, ensure that you have a prepared dataset.
-
+## Training
 ### Step 1: Dataset Preparation
 1. Create a folder with the desired name inside `Applio-RVC-Fork/datasets/`.
 2. Download the audio files intended for training into this folder.
@@ -29,3 +27,22 @@ Before you start, ensure that you have a prepared dataset.
 1. Once training is completed, generate the index file by clicking the "Train Feature Index" button.
 2. If you followed the steps correctly, it should resemble the provided example.
 3. To save your model, select a preferred saving method and click the corresponding button. The .zip file containing your model will be located inside `Applio-RVC-Fork/logs/finished/` folder.
+
+## Tensorboard
+1. Open TensorBoard by running the following command in your terminal:
+
+   ```
+   tensorboard --logdir=path/to/your/logs
+   ```
+
+   Replace "path/to/your/logs" with the actual path to your TensorBoard logs.
+
+2. Once TensorBoard is running, open your web browser and navigate to `http://localhost:6006` (or the address indicated in your terminal).
+
+3. Click on the "Scalars" tab in TensorBoard.
+
+4. Look for the "g/total" metric at the top to monitor the progress of your training.
+
+![TensorBoard Screenshot](https://cdn.discordapp.com/attachments/1139925179489853470/1178729423411884152/image.png)
+
+This image provides a visual guide for locating the "g/total" metric within the "Scalars" tab.
