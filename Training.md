@@ -1,7 +1,5 @@
-## Model Training Guide for Applio
-
 ### Prerequisites
-Before you start, ensure that you have a prepared dataset. Follow the tutorial for creating a dataset [here](#) if you haven't done so already.
+Before you start, ensure that you have a prepared dataset.
 
 ### Step 1: Dataset Preparation
 1. Create a folder with the desired name inside `Applio-RVC-Fork/datasets/`.
